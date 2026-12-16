@@ -1,0 +1,6 @@
+{
+  "name": "Job Card – Field Services Management",
+  "description": "Enterprise field services job card system supporting pure digital logging, hybrid hard-copy scanning, lifecycle states, Google Drive sync, and official Customer/Office print layouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

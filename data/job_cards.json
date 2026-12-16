@@ -1,0 +1,552 @@
+[
+  {
+    "id": "c367d172-fc4c-466a-8fd1-9b0314f1a4b9",
+    "jobCardNumber": "JC/2025/000122",
+    "sequenceNumber": 122,
+    "year": 2025,
+    "month": "12",
+    "status": "IN_PROGRESS",
+    "mode": "HYBRID_HARD_COPY",
+    "customerId": "STCUS0117",
+    "customerName": "Citrus - Head Office",
+    "customerAddress": "No. 56/1, Kynsey Road, Colombo 08",
+    "contactPerson": "M",
+    "contactPhone": "+94112866836",
+    "contactEmail": "",
+    "assignedEngineers": [
+      {
+        "id": "STENG0003",
+        "name": "Somathilaka",
+        "code": "STENG0003",
+        "phone": "+94711236352",
+        "specialization": "Field Technician"
+      }
+    ],
+    "complaintNature": "IP Phone Call Transfer Issue\nIDD Out call issue",
+    "loggedDate": "2025-12-22",
+    "loggedTime": "09:00",
+    "attendedDate": "2026-09-04",
+    "attendedTime": "17:57",
+    "completedDate": "",
+    "completedTime": "",
+    "workDoneSteps": [],
+    "statusSummary": "",
+    "sparePartsRequired": "",
+    "sparePartsStatus": "NOT_REQUIRED",
+    "customerConfirmation": {
+      "personName": "M",
+      "designation": "",
+      "remarks": "",
+      "confirmedAt": "2026-09-04"
+    },
+    "googleDriveSync": {
+      "path": "Google Drive/JobCards/2025/12/JC_2025_000122.pdf",
+      "filename": "JC_2025_000122.pdf",
+      "status": "SYNCED",
+      "syncedAt": "2026-09-04T12:35:53.263+00:00",
+      "fileSizeBytes": 245000
+    },
+    "createdAt": "2026-09-04T12:32:54.720598+00:00",
+    "updatedAt": "2026-09-04T12:42:38.589Z"
+  },
+  {
+    "id": "46eb468b-9ee9-4e83-bd8a-23d3be903b29",
+    "jobCardNumber": "JC/2025/000121",
+    "sequenceNumber": 121,
+    "year": 2025,
+    "month": "12",
+    "status": "IN_PROGRESS",
+    "mode": "HYBRID_HARD_COPY",
+    "customerId": "STCUS0100",
+    "customerName": "The Eden Beruwala",
+    "customerAddress": "Kaluwamodara, Beruwala, Sri Lanka",
+    "contactPerson": "Mr. Asanka",
+    "contactPhone": "+94112866836",
+    "contactEmail": "",
+    "assignedEngineers": [
+      {
+        "id": "STENG0003",
+        "name": "Somathilaka",
+        "code": "STENG0003",
+        "phone": "+94711236352",
+        "specialization": "Field Technician"
+      }
+    ],
+    "complaintNature": "530 and 531 Outside dialling issue",
+    "loggedDate": "2025-12-17",
+    "loggedTime": "12:10",
+    "attendedDate": "2026-09-03",
+    "attendedTime": "12:28",
+    "completedDate": "",
+    "completedTime": "",
+    "workDoneSteps": [],
+    "statusSummary": "",
+    "sparePartsRequired": "",
+    "sparePartsStatus": "NOT_REQUIRED",
+    "customerConfirmation": {
+      "personName": "Mr. Asanka",
+      "designation": "",
+      "remarks": "",
+      "confirmedAt": "2026-09-04"
+    },
+    "googleDriveSync": {
+      "path": "Google Drive/JobCards/2025/12/JC_2025_000121.pdf",
+      "filename": "JC_2025_000121.pdf",
+      "status": "SYNCED",
+      "syncedAt": "2026-09-04T12:33:32.023+00:00",
+      "fileSizeBytes": 245000
+    },
+    "createdAt": "2026-09-03T06:59:57.542341+00:00",
+    "updatedAt": "2026-09-04T12:33:32.023+00:00"
+  },
+  {
+    "id": "c485883a-cbd9-44ca-a654-e7055e9c8ca1",
+    "jobCardNumber": "JC/2026/000120",
+    "sequenceNumber": 120,
+    "year": 2026,
+    "month": "11",
+    "status": "CLOSED",
+    "mode": "PURE_DIGITAL",
+    "customerId": "STCUS0145",
+    "customerName": "Douglas & Sons (Pvt) Ltd",
+    "customerAddress": "#290/25, Sri Sangaraja Mawatha, Colombo 10.",
+    "contactPerson": "Tharindu",
+    "contactPhone": "+94112866836",
+    "contactEmail": "",
+    "assignedEngineers": [
+      {
+        "id": "STENG0003",
+        "name": "Somathilaka",
+        "code": "STENG0003",
+        "phone": "+94711236352",
+        "specialization": "Field Technician"
+      }
+    ],
+    "complaintNature": "Enabling the Call Waiting feature for internal calls – HO PABX\nCall forward calls 8413 to +94 76 614 8440",
+    "loggedDate": "2025-11-18",
+    "loggedTime": "10:00",
+    "attendedDate": "2026-09-03",
+    "attendedTime": "12:20",
+    "completedDate": "2026-09-03",
+    "completedTime": "12:26",
+    "workDoneSteps": [
+      {
+        "id": "f11d58e7-5999-47bc-a160-f822c060bc4a",
+        "stepNumber": 1,
+        "description": "Online",
+        "completedAt": "2026-09-03T06:57:03.698926+00:00"
+      }
+    ],
+    "statusSummary": "Both Rectified",
+    "sparePartsRequired": "",
+    "sparePartsStatus": "NOT_REQUIRED",
+    "customerConfirmation": {
+      "personName": "Tharindu",
+      "designation": "",
+      "remarks": "",
+      "confirmedAt": "2026-09-03"
+    },
+    "googleDriveSync": {
+      "path": "Google Drive/JobCards/2025/11/JC_2026_000120.pdf",
+      "filename": "JC_2026_000120.pdf",
+      "status": "SYNCED",
+      "syncedAt": "2026-09-03T06:57:03.503+00:00",
+      "fileSizeBytes": 245000
+    },
+    "createdAt": "2026-09-03T06:52:54.173383+00:00",
+    "updatedAt": "2026-09-03T06:57:03.503+00:00"
+  },
+  {
+    "id": "4a3526d1-10b6-47e4-831d-6710f4d660b3",
+    "jobCardNumber": "JC/2025/000119",
+    "sequenceNumber": 119,
+    "year": 2025,
+    "month": "09",
+    "status": "CLOSED",
+    "mode": "PURE_DIGITAL",
+    "customerId": "STCUS0104",
+    "customerName": "DSL Lanka",
+    "customerAddress": "Biyagama Export Processing Zonec, Walgama, Malwana",
+    "contactPerson": "Mr. Tharindu",
+    "contactPhone": "+94112866836",
+    "contactEmail": "",
+    "assignedEngineers": [
+      {
+        "id": "STENG0003",
+        "name": "Somathilaka",
+        "code": "STENG0003",
+        "phone": "+94711236352",
+        "specialization": "Field Technician"
+      }
+    ],
+    "complaintNature": "Operator Terminal Configurations changed 09/15/2025\nCall Transfer issue 09/16/2025\nContact - Mr. Ridma",
+    "loggedDate": "2025-09-15",
+    "loggedTime": "15:00",
+    "attendedDate": "2026-09-03",
+    "attendedTime": "12:13",
+    "completedDate": "2026-09-03",
+    "completedTime": "12:28",
+    "workDoneSteps": [
+      {
+        "id": "ddcce35e-836d-4823-97d0-db5974e2523d",
+        "stepNumber": 1,
+        "description": "Re-configured the operator terminal.",
+        "completedAt": "2026-09-03T06:58:14.557826+00:00"
+      },
+      {
+        "id": "123bbaf1-76e6-483f-8efd-586e851e9033",
+        "stepNumber": 2,
+        "description": "Call Transfer issue sorted",
+        "completedAt": "2026-09-03T06:58:14.557826+00:00"
+      }
+    ],
+    "statusSummary": "Tested OK and informed Ridma",
+    "sparePartsRequired": "",
+    "sparePartsStatus": "NOT_REQUIRED",
+    "customerConfirmation": {
+      "personName": "Mr. Tharindu",
+      "designation": "",
+      "remarks": "",
+      "confirmedAt": "2026-09-03"
+    },
+    "googleDriveSync": {
+      "path": "Google Drive/JobCards/2025/09/JC_2025_000119.pdf",
+      "filename": "JC_2025_000119.pdf",
+      "status": "SYNCED",
+      "syncedAt": "2026-09-03T06:58:14.377+00:00",
+      "fileSizeBytes": 245000
+    },
+    "createdAt": "2026-09-03T06:48:52.189113+00:00",
+    "updatedAt": "2026-09-03T06:58:14.377+00:00"
+  },
+  {
+    "id": "eb86e71e-5ea5-4c3c-84cb-5b6de9f26416",
+    "jobCardNumber": "JC/2025/000117",
+    "sequenceNumber": 117,
+    "year": 2025,
+    "month": "09",
+    "status": "CLOSED",
+    "mode": "HYBRID_HARD_COPY",
+    "customerId": "STCUS0145",
+    "customerName": "Douglas & Sons (Pvt) Ltd",
+    "customerAddress": "#290/25, Sri Sangaraja Mawatha, Colombo 10.",
+    "contactPerson": "Tharindu",
+    "contactPhone": "+94112866836",
+    "contactEmail": "",
+    "assignedEngineers": [
+      {
+        "id": "STENG0003",
+        "name": "Somathilaka",
+        "code": "STENG0003",
+        "phone": "+94711236352",
+        "specialization": "Field Technician"
+      }
+    ],
+    "complaintNature": "DSL IT Solutions - check the Call connectivity issue intercompany DSL",
+    "loggedDate": "2026-09-02",
+    "loggedTime": "15:48",
+    "attendedDate": "2026-09-02",
+    "attendedTime": "15:48",
+    "completedDate": "2026-09-03",
+    "completedTime": "11:06",
+    "workDoneSteps": [
+      {
+        "id": "c4dbe193-0559-4eea-b804-e85edc1e340c",
+        "stepNumber": 1,
+        "description": "Compleated- for Testing ",
+        "completedAt": "2026-09-03T05:40:33.873441+00:00"
+      }
+    ],
+    "statusSummary": "Testing",
+    "sparePartsRequired": "",
+    "sparePartsStatus": "NOT_REQUIRED",
+    "customerConfirmation": {
+      "personName": "Tharindu",
+      "designation": "",
+      "remarks": "",
+      "confirmedAt": "2026-09-03"
+    },
+    "hardCopyFile": {
+      "name": "JOB CARD JC-2025-000117.pdf",
+      "fileUrl": "/uploads/JC_2025_000117_1788414027617_JC_2025_000117_Hybrid_HardCopy__1_.pdf",
+      "size": 245000,
+      "mimeType": "application/pdf",
+      "uploadedAt": "2026-09-03T05:40:33.444+00:00"
+    },
+    "googleDriveSync": {
+      "path": "Google Drive/JobCards/2025/09/JC_2025_000117.pdf",
+      "filename": "JC_2025_000117.pdf",
+      "status": "SYNCED",
+      "syncedAt": "2026-09-03T05:40:33.444+00:00",
+      "fileSizeBytes": 245000
+    },
+    "createdAt": "2026-09-02T10:21:41.798176+00:00",
+    "updatedAt": "2026-09-03T05:40:33.444+00:00"
+  },
+  {
+    "id": "b9af206a-d4fe-4c92-8fa3-f5cc973e9d00",
+    "jobCardNumber": "JC/2025/000116",
+    "sequenceNumber": 116,
+    "year": 2025,
+    "month": "08",
+    "status": "CLOSED",
+    "mode": "HYBRID_HARD_COPY",
+    "customerId": "STCUS0145",
+    "customerName": "Douglas & Sons (Pvt) Ltd",
+    "customerAddress": "#290/25, Sri Sangaraja Mawatha, Colombo 10.",
+    "contactPerson": "Tharindu",
+    "contactPhone": "+94112866836",
+    "contactEmail": "",
+    "assignedEngineers": [
+      {
+        "id": "STENG0003",
+        "name": "Somathilaka",
+        "code": "STENG0003",
+        "phone": "+94711236352",
+        "specialization": "Field Technician"
+      }
+    ],
+    "complaintNature": "With reference to JC/2025/000117 Call Route Restoration and Testing",
+    "loggedDate": "2025-08-07",
+    "loggedTime": "09:30",
+    "attendedDate": "2025-08-07",
+    "attendedTime": "09:45",
+    "completedDate": "2025-08-07",
+    "completedTime": "12:30",
+    "workDoneSteps": [
+      {
+        "id": "308600c3-0741-45bc-9068-913dda70ac12",
+        "stepNumber": 1,
+        "description": "Effected PBX call rote reconfiguration",
+        "completedAt": "2026-09-03T06:34:45.975229+00:00"
+      },
+      {
+        "id": "912da051-31d0-4b0a-8f86-02550f1b042a",
+        "stepNumber": 2,
+        "description": "Testing - Completed ",
+        "completedAt": "2026-09-03T06:34:45.975229+00:00"
+      }
+    ],
+    "statusSummary": "Completed and informed the customer",
+    "sparePartsRequired": "",
+    "sparePartsStatus": "NOT_REQUIRED",
+    "customerConfirmation": {
+      "personName": "Tharindu",
+      "designation": "",
+      "remarks": "",
+      "confirmedAt": "2026-09-03"
+    },
+    "hardCopyFile": {
+      "name": "JOB CARD JC-2025-000116.pdf",
+      "fileUrl": "/uploads/JC_2025_000116_1788417276245_UM7711_faceplate.pdf",
+      "size": 245000,
+      "mimeType": "application/pdf",
+      "uploadedAt": "2026-09-03T06:34:45.759+00:00"
+    },
+    "googleDriveSync": {
+      "path": "Google Drive/JobCards/2025/08/JC_2025_000116.pdf",
+      "filename": "JC_2025_000116.pdf",
+      "status": "SYNCED",
+      "syncedAt": "2026-09-03T06:34:45.759+00:00",
+      "fileSizeBytes": 245000
+    },
+    "createdAt": "2026-09-01T09:56:41.139025+00:00",
+    "updatedAt": "2026-09-03T06:34:45.759+00:00"
+  },
+  {
+    "id": "82505ae3-2199-4fe4-961d-1db3f24e5af3",
+    "jobCardNumber": "JC/2025/000115",
+    "sequenceNumber": 115,
+    "year": 2025,
+    "month": "02",
+    "status": "CLOSED",
+    "mode": "PURE_DIGITAL",
+    "customerId": "STCUS0145",
+    "customerName": "Douglas & Sons (Pvt) Ltd",
+    "customerAddress": "#290/25, Sri Sangaraja Mawatha, Colombo 10.",
+    "contactPerson": "Mr. Asanka",
+    "contactPhone": "+94112866836",
+    "contactEmail": "",
+    "assignedEngineers": [
+      {
+        "id": "STENG0003",
+        "name": "Somathilaka",
+        "code": "STENG0003",
+        "phone": "+94711236352",
+        "specialization": "Field Technician"
+      }
+    ],
+    "complaintNature": "Key Re-Programming – Ext : 8459",
+    "loggedDate": "2025-02-09",
+    "loggedTime": "11:15",
+    "attendedDate": "2026-09-01",
+    "attendedTime": "15:15",
+    "completedDate": "2025-02-03",
+    "completedTime": "00:25",
+    "workDoneSteps": [
+      {
+        "id": "ac23df23-47cb-4142-9649-8f616d4634de",
+        "stepNumber": 1,
+        "description": "Key Re-Programming (Online) – Ext: 8459",
+        "completedAt": "2026-09-01T09:52:38.366045+00:00"
+      }
+    ],
+    "statusSummary": "Tested OK",
+    "sparePartsRequired": "",
+    "sparePartsStatus": "NOT_REQUIRED",
+    "customerConfirmation": {
+      "personName": "",
+      "designation": "",
+      "remarks": ""
+    },
+    "googleDriveSync": {
+      "path": "Google Drive/JobCards/2025/02/JC_2025_000115.pdf",
+      "filename": "JC_2025_000115.pdf",
+      "status": "SYNCED",
+      "syncedAt": "2026-09-01T09:52:38.162+00:00",
+      "fileSizeBytes": 245000
+    },
+    "createdAt": "2026-09-01T09:49:32.127718+00:00",
+    "updatedAt": "2026-09-01T09:52:38.162+00:00"
+  },
+  {
+    "id": "fb31635b-c8be-45c5-8de1-900d8fa7ad34",
+    "jobCardNumber": "JC/2024/000105",
+    "sequenceNumber": 105,
+    "year": 2024,
+    "month": "12",
+    "status": "CLOSED",
+    "mode": "PURE_DIGITAL",
+    "customerId": "STCUS0104",
+    "customerName": "DSL Lanka",
+    "customerAddress": "Biyagama Export Processing Zonec, Walgama, Malwana",
+    "contactPerson": "Test Custo",
+    "contactPhone": "+94112866836",
+    "contactEmail": "",
+    "assignedEngineers": [
+      {
+        "id": "STENG0003",
+        "name": "Somathilaka",
+        "code": "STENG0003",
+        "phone": "+94711236352",
+        "specialization": "Field Technician"
+      }
+    ],
+    "complaintNature": "Some extensions are not working need to check and trace",
+    "loggedDate": "2024-12-13",
+    "loggedTime": "08:30",
+    "attendedDate": "2026-08-25",
+    "attendedTime": "10:00",
+    "completedDate": "2026-08-29",
+    "completedTime": "16:30",
+    "workDoneSteps": [
+      {
+        "id": "56259e9b-5bce-42b5-8a97-b56c82bff3f2",
+        "stepNumber": 1,
+        "description": "Checked, traced and reconnected 3 extensions (4245, 4234, 4233)",
+        "completedAt": "2026-08-31T10:10:29.613997+00:00"
+      },
+      {
+        "id": "2eeaf505-c164-45df-a45c-73df0d7b7881",
+        "stepNumber": 2,
+        "description": "New Extension – Up to the Rubber Dept. DP Ext. 4247 Tested OK",
+        "completedAt": "2026-08-31T10:10:29.613997+00:00"
+      },
+      {
+        "id": "889b6336-bd70-43c3-95ba-f84675c99af0",
+        "stepNumber": 3,
+        "description": "Maintains Dept. extension tested damaged beyond repair, Informed the customer that Need to rewire.",
+        "completedAt": "2026-08-31T10:10:29.613997+00:00"
+      }
+    ],
+    "statusSummary": "Tested OK",
+    "sparePartsRequired": "",
+    "sparePartsStatus": "NOT_REQUIRED",
+    "customerConfirmation": {
+      "personName": "Test Custo",
+      "designation": "Manager",
+      "remarks": "",
+      "confirmedAt": "2026-08-31"
+    },
+    "hardCopyFile": {
+      "name": "JOB CARD JC-2024-000105.pdf",
+      "fileUrl": "/uploads/JC_2024_000106_1787653322534_JOB_CARD_JC2024-000105.pdf",
+      "size": 245000,
+      "mimeType": "application/pdf",
+      "uploadedAt": "2026-08-31T10:10:29.398+00:00"
+    },
+    "googleDriveSync": {
+      "path": "Google Drive/JobCards/2024/12/JC_2024_000105.pdf",
+      "filename": "JC_2024_000105.pdf",
+      "status": "SYNCED",
+      "syncedAt": "2026-08-31T10:10:29.398+00:00",
+      "fileSizeBytes": 245000
+    },
+    "createdAt": "2026-08-25T18:31:30.591541+00:00",
+    "updatedAt": "2026-08-31T10:10:29.398+00:00"
+  },
+  {
+    "id": "242b08a5-2cc2-4d24-9056-e9b5ba73758d",
+    "jobCardNumber": "JC/2024/000104",
+    "sequenceNumber": 104,
+    "year": 2024,
+    "month": "12",
+    "status": "CLOSED",
+    "mode": "PURE_DIGITAL",
+    "customerId": "STCUS0104",
+    "customerName": "DSL Lanka",
+    "customerAddress": "Biyagama Export Processing Zonec, Walgama, Malwana",
+    "contactPerson": "Mr. Asanka",
+    "contactPhone": "+94112866836",
+    "contactEmail": "",
+    "assignedEngineers": [
+      {
+        "id": "STENG0003",
+        "name": "Somathilaka",
+        "code": "STENG0003",
+        "phone": "+94711236352",
+        "specialization": "Field Technician"
+      }
+    ],
+    "complaintNature": "Some extensions are not working need to check and trace",
+    "loggedDate": "2024-12-13",
+    "loggedTime": "08:30",
+    "attendedDate": "2026-08-25",
+    "attendedTime": "10:00",
+    "completedDate": "2026-09-02",
+    "completedTime": "09:41",
+    "workDoneSteps": [
+      {
+        "id": "8fd2fbee-a6b4-48d4-88d1-c377afbe848e",
+        "stepNumber": 1,
+        "description": "Testing Done ",
+        "completedAt": "2026-09-02T04:11:52.891997+00:00"
+      }
+    ],
+    "statusSummary": "Tested OK",
+    "sparePartsRequired": "",
+    "sparePartsStatus": "NOT_REQUIRED",
+    "customerConfirmation": {
+      "personName": "Mr. Asanka",
+      "designation": "",
+      "remarks": "",
+      "confirmedAt": "2026-09-02"
+    },
+    "hardCopyFile": {
+      "name": "JOB CARD JC-2024-000104.pdf",
+      "fileUrl": "/uploads/JC_2024_000106_1787653322534_JOB_CARD_JC2024-000105.pdf",
+      "size": 245000,
+      "mimeType": "application/pdf",
+      "uploadedAt": "2026-09-02T04:11:52.689+00:00"
+    },
+    "googleDriveSync": {
+      "path": "Google Drive/JobCards/2024/12/JC_2024_000104.pdf",
+      "filename": "JC_2024_000104.pdf",
+      "status": "SYNCED",
+      "syncedAt": "2026-09-02T04:11:52.689+00:00",
+      "fileSizeBytes": 245000
+    },
+    "createdAt": "2026-08-25T10:31:28.0981+00:00",
+    "updatedAt": "2026-09-02T04:11:52.689+00:00"
+  }
+]
